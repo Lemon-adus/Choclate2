@@ -1,0 +1,117 @@
+// @media (max-width:769px){
+//     body{
+//         &.header{
+//             &_logo{
+//                 display: none;
+//             }
+//         }
+//     }
+// }
+@media screen and (max-width: 768px) {
+    body {
+        .header{
+            max-width: 704px;
+            &_menu{
+                display: block;
+            }
+
+            &_logo{
+                display: none;
+            }
+
+            &_logolab{
+                display: flex;
+            }
+            &_container{display: none;}
+        }
+
+        main{
+            .treat{
+                max-width: 704px;
+                padding-top: 671px;
+                background-position-x: center;
+
+
+                &_rectangle{
+                    display: none;
+                }
+
+                &_title{
+                    font-family: Montserrat;
+                    font-weight: 500;
+                    font-size: 28px;
+                    leading-trim: NONE;
+                    line-height: 34px;
+                    letter-spacing: -3%;
+
+                }
+
+                &_content{
+                    max-width: 624px;
+                }
+            }
+
+            .info{
+                &_container{
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    max-width: 704px;
+                    row-gap: 50px;
+                    column-gap: 60px;
+
+                    &--content{
+                        &--border{
+                            display: none;
+                        }
+                    }
+                }
+            }
+
+            .taste{
+                max-width: 704px;
+
+                &_container{
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 30px;
+                }
+
+                &_content{
+
+                }
+            }
+
+            .made{
+                max-width: 614px;
+                margin-bottom: 100px;
+
+                &_line{
+                    display: none;
+                }
+
+                &_container{
+                    flex-direction: column;
+
+                    &--content{
+                        margin-top: 20px;
+                    }
+                }
+            }
+
+            .top{
+                max-width: 704px;
+                &_container{
+                    width: 344px;
+                    height: 464px;
+                }
+            }
+        }
+        #pineapple{
+            display: none;
+        }
+
+        #get{
+            display: none;
+        }
+    }
+}

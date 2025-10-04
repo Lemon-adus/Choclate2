@@ -1,0 +1,1062 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@media screen and (max-width: 768px) {
+  body .header {
+    max-width: 704px;
+  }
+  body .header_menu {
+    display: block;
+  }
+  body .header_logo {
+    display: none;
+  }
+  body .header_logolab {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+  }
+  body .header_container {
+    display: none;
+  }
+  body main .treat {
+    max-width: 704px;
+    padding-top: 671px;
+    background-position-x: center;
+  }
+  body main .treat_rectangle {
+    display: none;
+  }
+  body main .treat_title {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 28px;
+    leading-trim: NONE;
+    line-height: 34px;
+    letter-spacing: -3%;
+  }
+  body main .treat_content {
+    max-width: 624px;
+  }
+  body main .info_container {
+    display: -ms-grid;
+    display: grid;
+    -ms-grid-columns: 1fr 1fr;
+        grid-template-columns: 1fr 1fr;
+    max-width: 704px;
+    row-gap: 50px;
+    -webkit-column-gap: 60px;
+            column-gap: 60px;
+  }
+  body main .info_container--content--border {
+    display: none;
+  }
+  body main .taste {
+    max-width: 704px;
+  }
+  body main .taste_container {
+    display: -ms-grid;
+    display: grid;
+    -ms-grid-columns: 1fr 1fr;
+        grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+  body main .made {
+    max-width: 614px;
+    margin-bottom: 100px;
+  }
+  body main .made_line {
+    display: none;
+  }
+  body main .made_container {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+  body main .made_container--content {
+    margin-top: 20px;
+  }
+  body main .top {
+    max-width: 704px;
+  }
+  body main .top_container {
+    width: 344px;
+    height: 464px;
+  }
+  body #pineapple {
+    display: none;
+  }
+  body #get {
+    display: none;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+.header {
+  background-color: #FAFAFA;
+  max-width: 1136px;
+  width: 100%;
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-top: 24px;
+}
+
+.header_menu {
+  display: none;
+}
+
+.header_logolab {
+  display: none;
+}
+
+.header_container {
+  max-width: 735px;
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.header_container--content {
+  max-width: 532px;
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+.header_container--content--link {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 16px;
+  letter-spacing: -2%;
+  vertical-align: middle;
+  text-decoration: none;
+  color: #111111;
+}
+
+.header_container--content--link:hover {
+  color: #FD9222;
+}
+
+.header_container--links {
+  max-width: 66px;
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+.header_container--links--instagram {
+  -webkit-transition-duration: 250ms;
+          transition-duration: 250ms;
+  cursor: pointer;
+}
+
+.header_container--links--instagram:hover {
+  stroke: #FD9222;
+}
+
+.header_container--links--twit {
+  -webkit-transition-duration: 250ms;
+          transition-duration: 250ms;
+  cursor: pointer;
+}
+
+.header_container--links--twit:hover {
+  stroke: #FD9222;
+}
+
+main {
+  background-color: #FAFAFA;
+}
+
+main .treat {
+  background-image: url(./choc_img/cocoa.png);
+  background-size: cover;
+  padding-top: 208px;
+  max-width: 1136px;
+  width: 100%;
+  margin: 0 auto;
+  border-radius: 30px;
+  margin-top: 32px;
+  padding-bottom: 40px;
+}
+
+main .treat_rectangle {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  height: 119px;
+  background-color: #D9D9D9;
+  margin-bottom: 54px;
+}
+
+main .treat_title {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 34px;
+  letter-spacing: -3%;
+  color: #FFFFFF;
+  width: 530px;
+}
+
+main .treat_container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+main .treat_container--content {
+  max-width: 341px;
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-top: 32px;
+}
+
+main .treat_container--content--buy {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  padding: 14px 40px;
+  color: #FFFFFF;
+  background-color: #FD9222;
+  border: none;
+  border: 2px solid #FD9222;
+  border-radius: 100px;
+  -webkit-transition-duration: 250ms;
+          transition-duration: 250ms;
+}
+
+main .treat_container--content--buy:hover {
+  color: #FD9222;
+  border-color: #FCF1E0;
+  background-color: #FCF1E0;
+}
+
+main .treat_container--content--how {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  padding: 14px 40px;
+  background: none;
+  border: none;
+  border: 1px solid #FFFFFF;
+  border-radius: 100px;
+  -webkit-transition-duration: 250ms;
+          transition-duration: 250ms;
+}
+
+main .treat_container--content--how:hover {
+  color: #FD9222;
+  border-color: #FD9222;
+}
+
+main .treat_container--last {
+  max-width: 130px;
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  background: none;
+  border: none;
+  text-decoration: none;
+  margin-top: 32px;
+}
+
+main .treat_container--last--text {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -3%;
+  color: #FFFFFF;
+  -webkit-transition-duration: 250ms;
+          transition-duration: 250ms;
+}
+
+main .treat_container--last--content--svg {
+  -webkit-transition-duration: 250ms;
+          transition-duration: 250ms;
+}
+
+main .treat_container--last--content--svg--ecllipse {
+  -webkit-transition-duration: 250ms;
+          transition-duration: 250ms;
+}
+
+main .treat_container--last--content--svg--arrow {
+  -webkit-transition-duration: 250ms;
+          transition-duration: 250ms;
+}
+
+main .treat_content {
+  max-width: 1056px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+main .info {
+  background-color: #1E1823;
+  margin-top: 72px;
+  padding-top: 50px;
+  margin-bottom: 128px;
+  padding-bottom: 51px;
+}
+
+main .info_container {
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+main .info_container--content {
+  max-width: 308px;
+  width: 100%;
+}
+
+main .info_container--content--title {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  margin-bottom: 18px;
+  margin-top: 22px;
+}
+
+main .info_container--content--border {
+  width: 1px;
+  height: 124px;
+  background-color: #FFFFFF80;
+}
+
+main .info_container--content--text {
+  font-family: Montserrat;
+  font-weight: 400;
+  font-style: Regular;
+  line-height: 100%;
+  letter-spacing: -2%;
+  width: 308px;
+  color: #FFFFFFB2;
+}
+
+main .taste {
+  max-width: 1136px;
+  width: 100%;
+  margin: 0 auto;
+  margin-bottom: 128px;
+}
+
+main .taste_content {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+main .taste_content--title {
+  width: 411px;
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 28px;
+  letter-spacing: -3%;
+  text-align: center;
+  text-transform: uppercase;
+  color: #111111;
+  margin-bottom: 26px;
+}
+
+main .taste_content--span {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 28px;
+  letter-spacing: -3%;
+  text-align: center;
+  text-transform: uppercase;
+  color: #FD9222;
+}
+
+main .taste_content--text {
+  width: 484px;
+  font-family: Montserrat;
+  font-weight: 400;
+  font-size: 14px;
+  leading-trim: NONE;
+  line-height: 18px;
+  letter-spacing: -2%;
+  text-align: center;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+main .taste_container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  max-width: 1136px;
+  width: 100%;
+}
+
+main .taste_container_content {
+  padding-left: 28px;
+  padding-right: 36px;
+  padding-top: 28px;
+  padding-bottom: 28px;
+}
+
+main .taste_container_content--text {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 14px;
+  leading-trim: NONE;
+  line-height: 18px;
+  letter-spacing: -2%;
+  text-transform: uppercase;
+  margin-top: 36px;
+}
+
+main .made {
+  max-width: 1136px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+main .made_title {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 28px;
+  letter-spacing: -3%;
+  text-align: center;
+  text-transform: uppercase;
+  color: #111111;
+  margin-bottom: 50px;
+}
+
+main .made_title--span {
+  color: #FD9222;
+}
+
+main .made_container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-bottom: 36px;
+}
+
+main .made_container--play {
+  padding: 178px 278px;
+  background-image: url(./choc_img/image.png);
+}
+
+main .made_container--content {
+  background-color: #FFFFFF;
+  border-radius: 15px;
+  padding: 32px;
+}
+
+main .made_container--content--title {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 18px;
+  leading-trim: NONE;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #111111;
+  margin-bottom: 28px;
+  width: 350px;
+}
+
+main .made_container--content--list {
+  max-width: 452px;
+}
+
+main .made_container--content--list--li {
+  font-family: Montserrat;
+  font-weight: 400;
+  font-size: 14px;
+  leading-trim: NONE;
+  line-height: 18px;
+  letter-spacing: -2%;
+  color: #111111;
+  margin-bottom: 24px;
+}
+
+main .made_line {
+  width: 1136px;
+  height: 51px;
+  background-color: #D9D9D9;
+  margin-bottom: 41px;
+}
+
+main .product {
+  max-width: 1136px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+main .product_title {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 24px;
+  line-height: 28px;
+  letter-spacing: -3%;
+  text-align: center;
+  text-transform: uppercase;
+  color: #111111;
+  padding-bottom: 50px;
+}
+
+main .product_title--span {
+  color: #FD9222;
+}
+
+main .product_container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-bottom: 173px;
+}
+
+main .product_container--content {
+  width: 270px;
+  padding-top: 32px;
+  padding-bottom: 32px;
+  border: 1px solid #1111111A;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  border-radius: 15px;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+main .product_container--content--taste {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 18px;
+  leading-trim: NONE;
+  line-height: 24px;
+  letter-spacing: -2%;
+  text-transform: uppercase;
+  color: #111111;
+  margin-top: 8px;
+}
+
+main .product_container--content--text {
+  font-family: Montserrat;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+  leading-trim: NONE;
+  line-height: 14px;
+  letter-spacing: -2%;
+  color: #111111B2;
+  margin-top: 2px;
+  margin-bottom: 18px;
+}
+
+main .product_container--content--price {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 14px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #111111;
+  padding: 8px 20px;
+  border: 1px solid #1111111A;
+  background-color: #FAFAFA;
+  border-radius: 100px;
+}
+
+main .top {
+  max-width: 1136px;
+  width: 100%;
+  margin: 0 auto;
+  margin-bottom: 128px;
+}
+
+main .top_title {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 28px;
+  letter-spacing: -3%;
+  text-align: center;
+  text-transform: uppercase;
+  color: #111111;
+  margin-bottom: 50px;
+}
+
+main .top_title--span {
+  color: #FD9222;
+}
+
+main .top_container {
+  border-radius: 15px;
+  width: 368px;
+  height: 464px;
+}
+
+main .top_content {
+  margin-top: 32px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+}
+
+main .top_content--text {
+  font-family: Montserrat;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: -2%;
+  width: 407px;
+}
+
+main .top_content--button {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 18px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  padding: 14px 40px;
+  background-color: #FD9222;
+  border: none;
+  border: 2px solid #FD9222;
+  border-radius: 100px;
+}
+
+main .love {
+  max-width: 1136px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+main .love_title {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 28px;
+  letter-spacing: -3%;
+  text-align: center;
+  text-transform: uppercase;
+  color: #111111;
+  margin-bottom: 91px;
+}
+
+main .love_title--span {
+  color: #FD9222;
+}
+
+main .love_container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-bottom: 94px;
+}
+
+main .love_container--content {
+  background-color: #FFFFFF;
+  padding-bottom: 42px;
+  padding-left: 24px;
+  padding-right: 24px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  height: 226px;
+  border: 1px solid #1111111A;
+  border-radius: 15px;
+}
+
+main .love_container--content--img {
+  position: relative;
+  top: -20%;
+}
+
+main .love_container--content--name {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 18px;
+  leading-trim: NONE;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #111111;
+  margin-bottom: 24px;
+}
+
+main .love_container--content--text {
+  font-family: Montserrat;
+  font-weight: 400;
+  font-size: 14px;
+  leading-trim: NONE;
+  line-height: 18px;
+  letter-spacing: -2%;
+  text-align: center;
+  color: #111111B2;
+  width: 312px;
+  padding-bottom: 42px;
+}
+
+main .love_butoon {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+main .love_butoon--button {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 18px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  padding: 14px 40px;
+  background: none;
+  border: none;
+  border: 1px solid #FD9222;
+  border-radius: 100px;
+  margin-bottom: 128px;
+}
+
+main .explore {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  color: #FFFFFF;
+  background-image: url(./choc_img/Subcribe.png);
+  padding-top: 72px;
+  background-size: cover;
+}
+
+main .explore_title {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 28px;
+  letter-spacing: -3%;
+  text-align: center;
+  text-transform: uppercase;
+  width: 378px;
+}
+
+main .explore_text {
+  font-family: Montserrat;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  leading-trim: NONE;
+  line-height: 18px;
+  letter-spacing: -2%;
+  text-align: center;
+  width: 490px;
+  margin: 24px;
+}
+
+main .explore_button {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 18px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  background-color: #FD9222;
+  border: none;
+  border: 2px solid  #FD9222;
+  padding: 14px 40px;
+  border-radius: 100px;
+  color: #fff;
+  margin-bottom: 144px;
+}
+
+footer {
+  background-color: #1E1823;
+  color: #fff;
+}
+
+footer .cure {
+  max-width: 1136px;
+  width: 100%;
+  margin: 0 auto;
+  padding-top: 50px;
+  padding-bottom: 24px;
+}
+
+footer .cure_cure {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  padding-bottom: 36px;
+}
+
+footer .cure_title {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 28px;
+  leading-trim: NONE;
+  line-height: 34px;
+  letter-spacing: -2%;
+  width: 350px;
+}
+
+footer .cure_title--span {
+  color: #FD9222;
+}
+
+footer .cure_container {
+  max-width: 293px;
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+footer .cure_container--contact--us {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 14px;
+  leading-trim: NONE;
+  line-height: 18px;
+  letter-spacing: 0%;
+  margin-bottom: 14px;
+}
+
+footer .cure_container--contact--number {
+  font-family: Montserrat;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  leading-trim: NONE;
+  line-height: 18px;
+  letter-spacing: -2%;
+  padding-bottom: 4px;
+}
+
+footer .cure_container--contact--email {
+  font-family: Montserrat;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  leading-trim: NONE;
+  line-height: 18px;
+  letter-spacing: -2%;
+}
+
+footer .cure_container--contact--last {
+  max-width: 66px;
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+footer .cure_line {
+  width: 1136px;
+  height: 1px;
+  background-color: #FFFFFF1A;
+}
+
+footer .last {
+  max-width: 1136px;
+  width: 100%;
+  margin: 0 auto;
+  padding-bottom: 50px;
+}
+
+footer .last--content {
+  max-width: 532px;
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+footer .last--content--link {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-size: 14px;
+  leading-trim: NONE;
+  line-height: 16px;
+  letter-spacing: -2%;
+  vertical-align: middle;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+#c1 {
+  background-color: #FD9222;
+  color: #FFFFFF;
+  border-radius: 15px;
+}
+
+#c2 {
+  border: 1px solid #FD9222;
+  border-radius: 15px;
+}
+
+#c3 {
+  background-color: #1E1823;
+  color: #FFFFFF;
+  border-radius: 15px;
+}
+/*# sourceMappingURL=style.css.map */
